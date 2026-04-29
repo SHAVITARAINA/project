@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    --background: #0a0a0b;
+    --foreground: #f0f0f0;
+    --card: #151518;
+    --card-foreground: #f0f0f0;
+    --border: #2a2a2e;
+    --accent: #ff3b30;
+    --accent-foreground: #ffffff;
+    --muted: #1c1c21;
+    --muted-foreground: #8e8e93;
+  }
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* Technical grid background */
+.bg-grid {
+  background-image: 
+    linear-gradient(rgba(42, 42, 46, 0.4) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(42, 42, 46, 0.4) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.dashed-border {
+  border: 1px dashed var(--border);
+}
+
+.glow-red {
+  box-shadow: 0 0 15px rgba(255, 59, 48, 0.2);
+}
+
+.glow-green {
+  box-shadow: 0 0 15px rgba(52, 199, 89, 0.2);
+}
+
